@@ -1,0 +1,19 @@
+{
+  "name": "comtrade-js",
+  "version": "0.1.1",
+  "description": "Zero-dependency JavaScript reader/writer for COMTRADE (IEEE C37.111 / IEC 60255-24) power-system disturbance records: CFG 1991/1999/2013, DAT ASCII/BINARY/BINARY32/FLOAT32, CFF container, scaling and multi-rate timing",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./src/index.js" } },
+  "files": ["src", "index.d.ts", "README.md", "LICENSE", "CHANGELOG.md"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["comtrade","ieee-c37.111","iec-60255-24","power-systems","protection-relay","disturbance-recorder","oscillography","fault-recording","parser","codec","scada"],
+  "author": "Zoro",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "https://github.com/zoroabc2601-pixel/comtrade-js" },
+  "homepage": "https://github.com/zoroabc2601-pixel/comtrade-js",
+  "bugs": { "url": "https://github.com/zoroabc2601-pixel/comtrade-js/issues" },
+  "publishConfig": { "provenance": true }
+}
